@@ -144,7 +144,7 @@ Banking_ETL_SDP/
 └── README.md
 ```
 
-*Note: Update the folder structure above to match the actual files in your repository.*
+
 
 ## 🚀 Final Outcome
 
