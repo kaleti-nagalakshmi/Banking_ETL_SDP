@@ -84,7 +84,7 @@ The project uses four banking datasets:
 - Use AI/BI Dashboard to understand banking performance.
 - Support business analysis through meaningful insights.
 ## Project Workflow 
-![Project Workflow](images/workflow.png)
+![Project Workflow](banking_ETL_SDP/images/workflow.png)
 
 ## 🏗️ Project Architecture
 
