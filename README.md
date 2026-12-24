@@ -50,6 +50,7 @@ The project uses four banking datasets:
 
 ## 🔄 Project Workflow
 
+
 ### 1. Data Ingestion – Bronze Layer
 
 - Ingest raw banking CSV files into Databricks.
@@ -82,6 +83,8 @@ The project uses four banking datasets:
 - Prepare analytical datasets for reporting.
 - Use AI/BI Dashboard to understand banking performance.
 - Support business analysis through meaningful insights.
+## Project Workflow 
+![Project Workflow](images/workflow.png)
 
 ## 🏗️ Project Architecture
 
